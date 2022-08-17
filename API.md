@@ -1,7 +1,7 @@
 # Classes
 ## SauceNao
-> - constructor(dynamicParams: [RequestParams](RequestParams))
-> - SauceNao.find(staticParams: [RequestParams](RequestParams) | string | URL): Promise\<Response>
+> - constructor(dynamicParams: [RequestParams](#RequestParams))
+> - SauceNao.find(staticParams: [RequestParams](#RequestParams) | string | URL): Promise\<Response>
 
 ### SauceNao.find()
 
@@ -9,7 +9,7 @@ Params:
 
 | Title        | Type                       | Description            |
 |--------------|----------------------------|------------------------|
-| staticParams | [RequestParams](RequestParams), string, URL | Static params for find |
+| staticParams | [RequestParams](#RequestParams), string, URL | Static params for find |
 
 return Promise\<Response>
 
