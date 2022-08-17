@@ -23,7 +23,7 @@ return Promise\<Response>
 | dbmask   | false    | number         |
 | dbmaski  | false    | number         |
 | db       | false    | number         |
-| dbs      | false    | Array<numbers> |
+| dbs      | false    | Array\<numbers> |
 | numres   | false    | number         |
 | dedupe   | false    | 0, 1, 2        |
 | hide     | false    | 0, 1, 2, 3     |
