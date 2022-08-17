@@ -1,0 +1,1 @@
+This is documentation of SauceNao.js.
